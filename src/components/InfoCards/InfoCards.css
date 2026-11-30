@@ -1,0 +1,8 @@
+.info-cards {
+  display: flex; gap: 20px; max-width: 1200px; margin: 20px auto; padding: 0 20px;
+}
+.info-card {
+  flex: 1; background: #2a2a2a; padding: 20px; border-radius: 12px;
+  display: flex; align-items: center; gap: 20px; color: white;
+}
+.info-card__id { color: #f05a41; font-weight: bold; }

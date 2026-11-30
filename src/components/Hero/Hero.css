@@ -1,0 +1,114 @@
+.hero { 
+  max-width: 1200px; 
+  margin: 0 auto; 
+  padding: 20px; 
+  color: white; 
+}
+
+.hero__top-text { 
+  color:  rgb(240, 92, 66); 
+  font-size: 12px; 
+  letter-spacing: 1px; 
+  margin-bottom: 20px; 
+}
+
+.hero__content { 
+  display: flex; 
+  gap: 40px; 
+}
+
+.hero__big-card {
+  width: 400px; 
+  height: 400px; 
+  background: rgb(240, 92, 66); 
+  border-radius: 40px;
+  display: flex; 
+  flex-direction: column; 
+  justify-content: space-between;
+  padding: 40px; 
+  box-sizing: border-box; 
+  flex-shrink: 0;
+}
+
+.hero__number { 
+  font-size: 48px; 
+  font-weight: bold; 
+  color: #353131; 
+}
+
+.hero__card-title { 
+  font-size: 24px; 
+  font-weight: bold; 
+  color: #353131; 
+}
+
+.hero__right { 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+}
+
+.hero__title { 
+  font-size: 48px; 
+  margin: 0 0 20px 0; 
+  line-height: 1.1; 
+}
+
+.hero__subtitle { 
+  color: #a0a0a0; 
+  margin-bottom: 40px; 
+  line-height: 1.5; 
+}
+
+.hero__actions { 
+  display: flex; 
+  align-items: center; 
+  gap: 60px;
+  margin-top: 30px; 
+}
+
+.btn-yellow { 
+  background: #e6c875; 
+  color: #ffffff; 
+  border: none; 
+  padding: 22px 45px; 
+  border-radius: 14px; 
+  font-size: 18px; 
+  font-weight: 600; 
+  cursor: pointer; 
+  transition: transform 0.2s; 
+}
+
+.btn-yellow:hover { 
+  transform: scale(1.02); 
+}
+
+.dots { 
+  display: flex; 
+  gap: 16px; 
+}
+
+.dot { 
+  width: 150px; 
+  height: 100px; 
+  background: #2a2a2a; 
+  border-radius: 20px; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+}
+
+.dot::after { 
+  content: ''; 
+  width: 44px; 
+  height: 44px; 
+  border-radius: 50%; 
+}
+
+.dot-yellow::after { 
+  background: #e6c875; 
+}
+
+.dot-orange::after { 
+  background: #f05a41; 
+}

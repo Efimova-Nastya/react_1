@@ -1,0 +1,34 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #2a2a2a;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 1200px;
+}
+.header__logo { 
+    color: #f05a41; 
+    font-weight: bold; 
+    font-size: 20px; }
+.header__nav a { 
+    color: white; 
+    text-decoration: none; 
+    margin: 0 40px; 
+    font-size: 14px; 
+    
+}
+.btn { 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; }
+.btn--orange { 
+    background: #f05a41; 
+    color: 2a2a2a; 
+}
+.header__nav a.active {
+  color: #f05a41;
+  font-weight: 600;
+}
