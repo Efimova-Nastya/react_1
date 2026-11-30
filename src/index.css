@@ -79,3 +79,30 @@ body { margin: 0;
 .ticket-card h3 { margin-top: 0; }
 .ticket-card p { color: #a0a0a0; }
 .ticket-btn { margin-top: 20px; }
+.about-content {
+  max-width: 800px;
+  color: #a0a0a0;
+  line-height: 1.6;
+}
+.about-content p { 
+  margin-bottom: 20px; 
+}
+
+.about-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid #333;
+}
+.stat-item {
+  font-size: 18px;
+  color: white;
+}
+.stat-item span {
+  display: block;
+  font-size: 36px;
+  color: #f05a41;
+  font-weight: bold;
+  margin-bottom: 5px;
+}

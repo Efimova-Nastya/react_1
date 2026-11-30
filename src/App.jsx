@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header/Header';
 import HomePage from './pages/HomePage';
+import AboutPage from './pages/AboutPage';
 import ExpositionPage from './pages/ExpositionPage';
 import EventsPage from './pages/EventsPage';
 import MediaPage from './pages/MediaPage';
@@ -13,6 +14,7 @@ function App() {
       <Header />
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/about" element={<AboutPage />} />
         <Route path="/exposition" element={<ExpositionPage />} />
         <Route path="/events" element={<EventsPage />} />
         <Route path="/media" element={<MediaPage />} />

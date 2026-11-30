@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'; 
 import './Hero.css';
 
 const Hero = () => {
@@ -16,7 +17,7 @@ const Hero = () => {
             язык и внимание к деталям.
           </p>
           <div className="hero__actions">
-            <button className="btn-yellow">Подробнее</button>
+            <Link to="/about" className="btn-yellow btn-link">Подробнее</Link>
             <div className="dots">
               <div className="dot dot-yellow"></div>
               <div className="dot dot-orange"></div>
