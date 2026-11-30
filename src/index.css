@@ -106,3 +106,11 @@ body { margin: 0;
   font-weight: bold;
   margin-bottom: 5px;
 }
+.expo-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  display: block;
+}
